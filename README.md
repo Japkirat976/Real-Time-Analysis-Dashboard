@@ -224,6 +224,6 @@ npm run load-test
 ---
 
 
-Japkirat (Your GitHub username)
+Japkirat
 
 Feel free to open issues, fork, or contribute!
