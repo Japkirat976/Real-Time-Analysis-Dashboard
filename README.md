@@ -161,17 +161,33 @@ This project provides a production-grade architecture featuring real-time stream
 
 ```
 realtime_dashboard_analysis/
+├── .pids/
 ├── backend/
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
+│ ├── node_modules/
+│ ├── scripts/
+│ │ ├── auto_traffic.js
+│ │ ├── load_generator.js
+│ │ └── setup_indexes.js
+│ ├── src/
+│ ├── Dockerfile
+│ ├── package.json
+│ └── package-lock.json
+├── dev-logs/
 ├── frontend/
-│   ├── src/
-│   ├── index.html
-│   └── vite.config.js
+│ ├── node_modules/
+│ ├── src/
+│ ├── Dockerfile
+│ ├── index.html
+│ ├── package.json
+│ ├── package-lock.json
+│ └── vite.config.js
+├── db_setup.js
 ├── docker-compose.yml
 ├── docker.override.yml
 ├── manage.sh
+├── Makefile
+├── package.json
+├── package-lock.json
 └── README.md
 ```
 
